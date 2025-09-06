@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karighar - Empowering Indian Artisans</title>
+    <meta name="description" content="Showcase your traditional crafts through AI-driven storytelling, get heritage certificates, and connect with global buyers through immersive experiences.">
+    <link rel="stylesheet" href="css/karighar.css">
+    <link rel="stylesheet" href="css/karighar-modal.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon">K</div>
+                    <span class="logo-text">Karighar</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="#" class="nav-link active">Home</a>
+                    <a href="#upload" class="nav-link">Upload Craft</a>
+                    <a href="#dashboard" class="nav-link">Dashboard</a>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="btn btn-outline upload-btn">
+                        <i class="fas fa-upload"></i>
+                        Upload Craft
+                    </button>
+                    
+                    <!-- Mobile menu -->
+                    <div class="mobile-menu">
+                        <button class="mobile-btn"><i class="fas fa-home"></i></button>
+                        <button class="mobile-btn"><i class="fas fa-upload"></i></button>
+                        <button class="mobile-btn"><i class="fas fa-th-large"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <img src="https://media.craftmaestros.com/media/magefan_blog/The_culture_of_Indian_craft.png" alt="Traditional Indian Crafts" class="hero-image">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Empower Your 
+                    <span class="gradient-text">Craft Heritage</span>
+                </h1>
+                <p class="hero-description">
+                    Showcase your traditional crafts through AI-driven storytelling, 
+                    get heritage certificates, and connect with global buyers through immersive experiences.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-upload"></i>
+                        Upload Your Craft
+                    </button>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-users"></i>
+                        Artisan Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Revolutionizing Traditional Crafts</h2>
+                <p class="section-description">
+                    Combining ancient artistry with modern technology to preserve and promote 
+                    India's rich cultural heritage
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3 class="feature-title">AI Storytelling</h3>
+                    <p class="feature-description">Transform your craft into compelling stories with AI-powered heritage narratives</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">Heritage Certificates</h3>
+                    <p class="feature-description">Get authenticated certificates that showcase the cultural significance of your craft</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="feature-title">Global Reach</h3>
+                    <p class="feature-description">Connect with buyers worldwide through immersive AR experiences</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Artisan Support</h3>
+                    <p class="feature-description">Get AI-powered guidance on pricing, marketing, and growing your craft business</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Crafts Section -->
+    <section class="crafts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Artisan Crafts</h2>
+                <p class="section-description">
+                    Discover the stories behind these beautiful handmade creations
+                </p>
+            </div>
+            
+            <div class="crafts-grid">
+                <div class="craft-card" onclick="showCraft(1)">
+                    <div class="craft-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.a4HQ89Aqw8jfo4WJPqX_iQHaEK?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Traditional Pottery">
+                    </div>
+                    <div class="craft-content">
+                        <h3 class="craft-title">Traditional Pottery</h3>
+                        <p class="craft-artist">by Ravi Kumar</p>
+                        <button class="btn btn-ghost">
+                            View Story & Certificate →
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="craft-card" onclick="showCraft(2)">
+                    <div class="craft-image">
+                        <img src="https://img.freepik.com/premium-photo/handwoven-textiles-traditional-loom-artisan-fabrics-production_108146-8420.jpg" alt="Handwoven Textiles">
+                    </div>
+                    <div class="craft-content">
+                        <h3 class="craft-title">Handwoven Textiles</h3>
+                        <p class="craft-artist">by Meera Devi</p>
+                        <button class="btn btn-ghost">
+                            View Story & Certificate →
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="craft-card" onclick="showCraft(3)">
+                    <div class="craft-image">
+                        <img src="https://i.pinimg.com/originals/0c/b4/d4/0cb4d48293dc74940dba18dacbea269e.jpg" alt="Wood Carving">
+                    </div>
+                    <div class="craft-content">
+                        <h3 class="craft-title">Wood Carving</h3>
+                        <p class="craft-artist">by Arjun Singh</p>
+                        <button class="btn btn-ghost">
+                            View Story & Certificate →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="cta-title">Ready to Share Your Craft Story?</h2>
+            <p class="cta-description">
+                Join thousands of artisans preserving India's cultural heritage 
+                through modern storytelling and global connections
+            </p>
+            <button class="btn btn-secondary heritage-glow">
+                <i class="fas fa-upload"></i>
+                Start Your Journey
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">K</div>
+                    <span class="logo-text">Karighar</span>
+                </div>
+                <p class="footer-text">
+                    Empowering Indian artisans through technology & heritage preservation
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/karighar.js"></script>
+</body>
+</html>
